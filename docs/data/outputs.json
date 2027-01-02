@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:09:08",
+ "generated_at": "2027-01-02T12:08:13",
  "root": "/Users/alex/Desktop/Projects/Internal/Sports",
  "posted_schema": "null, or {\"platform\": \"x\", \"url\": \"...\", \"date\": \"YYYY-MM-DD\"}; kept across rebuilds (also settable in site/posted.json by id)",
  "examples": [
